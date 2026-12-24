@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Couleurs et police du site.
+   Chaque --color-xxx crée des classes Tailwind : bg-xxx, text-xxx, border-xxx. */
+@theme inline {
+  --color-marine: #0b2545; /* titres, voile du hero, pied de page */
+  --color-bleu: #1d5fa8; /* boutons et liens */
+  --color-bleu-clair: #eef4fb; /* fonds de section */
+  --color-vert: #3a7359; /* accents et icônes */
+  --color-vert-clair: #e8f3ed; /* fonds doux */
+  --color-texte: #334155; /* texte courant */
+
+  --font-sans: var(--font-geist-sans), Arial, sans-serif;
+}
+
+body {
+  background: white;
+  color: var(--color-texte);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+/* Contour visible pour la navigation au clavier. */
+:focus-visible {
+  outline: 3px solid var(--color-bleu);
+  outline-offset: 3px;
+}
+
+/* Défilement doux vers les sections, sauf si « réduire les animations » est activé. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
