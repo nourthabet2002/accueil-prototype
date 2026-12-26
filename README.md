@@ -4,6 +4,32 @@ Prototype de page d'accueil pour un fabricant marocain de dispositifs médicaux 
 
 **Toutes les données sont fictives** (textes, chiffres, contacts, actualités). La vidéo et l'image du hero sont générées par IA. Le site demande aux moteurs de recherche de ne pas le référencer.
 
+## Captures d'écran
+
+L'entreprise présentée est fictive et la vidéo du hero est générée par IA. Cliquer sur une image pour l'agrandir.
+
+<table>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="captures/01-accueil.png"><img src="captures/01-accueil.png" alt="Haut de la page d'accueil : titre, deux boutons et vidéo d'un atelier de fabrication" width="100%"></a>
+      <br>
+      01. Hero avec vidéo générée par IA
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="captures/02-sections.png"><img src="captures/02-sections.png" alt="Sections « Qui sommes-nous » et « Chiffres clés »" width="100%"></a>
+      <br>
+      02. Présentation et chiffres clés (fictifs)
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="captures/03-expertise.png"><img src="captures/03-expertise.png" alt="Sections « Nos domaines d'expertise » et « Qualité »" width="100%"></a>
+      <br>
+      03. Les quatre domaines d'expertise et la qualité
+    </td>
+  </tr>
+</table>
+
 ## Technologies
 
 Next.js 16 (App Router), TypeScript et Tailwind CSS.
